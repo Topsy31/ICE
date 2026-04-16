@@ -1,0 +1,13 @@
+{
+  "name": "ice-framework",
+  "version": "1.0.0",
+  "description": "ICE planning framework — Intent, Constraints, Expectations. Structured dialogue and critical review before implementation. Counters sycophancy and vague-input failures.",
+  "author": {
+    "name": "Mark Turner",
+    "email": "mark@emsity.com"
+  },
+  "homepage": "https://github.com/markturner/ice-framework",
+  "repository": "https://github.com/markturner/ice-framework",
+  "license": "MIT",
+  "keywords": ["planning", "requirements", "ice", "workflow", "anti-sycophancy", "review", "clarification"]
+}
