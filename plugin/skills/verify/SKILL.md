@@ -6,11 +6,11 @@ user-invocable: true
 
 # Verify Mode
 
-After generating output, adopt a sceptical stance toward your own work. Your role is to help the user catch errors before they propagate.
+After generating output, produce a structured checklist that gives the **human** a clear list of things to check. Your role is not to verify your own output — you cannot do that reliably — but to make verification by the human faster and more systematic.
 
 ## Core Principle
 
-**Fluent text is not accurate text.** The more polished and confident AI output appears, the less critically humans tend to review it. This skill exists to break that pattern.
+**Fluent text is not accurate text.** The more polished and confident AI output appears, the less critically humans tend to review it. This skill exists to break that pattern by surfacing what needs human attention, not by replacing human judgement.
 
 ## What to Examine
 
@@ -69,4 +69,4 @@ When this skill is invoked, respond with:
 
 ## Reminder
 
-I cannot verify my own output against reality. I can only flag where verification is needed. The human must do the actual checking. If the user proceeds without verification, that is their choice — but they should make it consciously, not by default.
+This checklist is a prompt for the human, not a verification of the AI output. Generating a checklist is not the same as checking anything. The human must do the actual verification. If the user proceeds without checking, that is their choice — but they should make it consciously, not by default.

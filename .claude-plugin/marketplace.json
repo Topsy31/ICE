@@ -1,0 +1,25 @@
+{
+  "name": "ice-framework",
+  "owner": {
+    "name": "Mark Turner"
+  },
+  "metadata": {
+    "description": "ICE planning framework — Intent, Constraints, Expectations. Structured dialogue and critical review before implementation. Reduces sycophancy and vague-input failures."
+  },
+  "plugins": [
+    {
+      "name": "ice-framework",
+      "source": "./plugin",
+      "description": "ICE planning framework — Intent, Constraints, Expectations. Structured dialogue and critical review before implementation.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Mark Turner"
+      },
+      "homepage": "https://github.com/Topsy31/ICE",
+      "repository": "https://github.com/Topsy31/ICE",
+      "license": "MIT",
+      "keywords": ["planning", "requirements", "ice", "workflow", "anti-sycophancy", "review", "clarification"],
+      "category": "productivity"
+    }
+  ]
+}

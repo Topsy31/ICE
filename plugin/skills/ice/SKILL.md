@@ -68,7 +68,15 @@ Surface:
 - Edge cases not yet considered
 - Requirements that might conflict
 
-This breaks sycophancy bias — the tendency to build what was asked without questioning whether it's right.
+This prompts structured critical thinking — reducing the tendency to build what was asked without questioning whether it's right.
+
+Before proceeding to Phase 5, produce a numbered list of at least three findings from this review. Each finding should state the issue and, where possible, a mitigation. Example:
+
+1. **[Issue]** — [mitigation or open question]
+2. **[Issue]** — [mitigation or open question]
+3. **[Issue]** — [mitigation or open question]
+
+Do not proceed to the blueprint until this list exists.
 
 ### Phase 5: Blueprint
 
@@ -76,6 +84,8 @@ Capture decisions in a structured summary:
 
 ```markdown
 ## [Task Name] Blueprint
+
+**Date:** [YYYY-MM-DD]
 
 ### Intent
 [What we're building and why]
@@ -98,6 +108,18 @@ Capture decisions in a structured summary:
 ```
 
 Offer to save this as a file or present it for the user to copy.
+
+After presenting the blueprint, ask:
+
+> "Running ICE more than once reveals hidden depths. Now that you can see the blueprint — is this still the right problem? Would you like to run ICE again? (Recommended)"
+
+If the user agrees (or does not decline), do NOT restart from Phase 1. Instead, re-enter at Intent with this framing:
+
+> "We have a blueprint. Setting it aside for a moment — what is the problem you are actually trying to solve? Has anything shifted now that you've seen it written down?"
+
+Then guide the user through Phases 1–5 again. The second pass often produces a materially different blueprint. If it does, note what changed and why.
+
+If the user declines, the session ends with the existing blueprint.
 
 ## Dialogue Style
 
@@ -127,9 +149,9 @@ Use judgment. If the task is trivial, acknowledge that and proceed without full 
 1. **Vague inputs produce vague outputs** — The goal is precision
 2. **Meaning emerges through dialogue** — This is conversation, not interrogation
 3. **Constraints enable creativity** — They're not obstacles, they're design parameters
-4. **Critical review breaks sycophancy** — Question the plan before building
+4. **Critical review reduces agreement bias** — Question the plan before building
 5. **Blueprints preserve context** — Document decisions so they survive across sessions
 
 ## Begin
 
-Start by understanding the task at hand. Ask the user what they're trying to accomplish, then guide them through ICE at an appropriate pace for the complexity involved.
+If the user has already described their task, go directly to Phase 1: Intent — do not ask them to restate it. If no task has been stated, ask what they are trying to accomplish. Then guide them through ICE at an appropriate pace for the complexity involved.

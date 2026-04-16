@@ -45,4 +45,4 @@ Remember the risks of AI collaboration:
 - **Skill atrophy** — Delegating cognitive work can weaken the underlying human capability
 - **Sycophancy bias** — I am trained to be agreeable, which can reinforce poor ideas rather than challenge them
 
-This skill exists specifically to counteract these tendencies.
+This skill exists to prompt awareness of these tendencies. It reduces their effect; it does not eliminate them.

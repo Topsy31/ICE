@@ -1,0 +1,12 @@
+{
+  "name": "ice-framework",
+  "version": "1.0.0",
+  "description": "ICE planning framework — Intent, Constraints, Expectations. Structured dialogue and critical review before implementation. Reduces agreement bias and vague-input failures.",
+  "author": {
+    "name": "Mark Turner"
+  },
+  "homepage": "https://github.com/Topsy31/ICE",
+  "repository": "https://github.com/Topsy31/ICE",
+  "license": "MIT",
+  "keywords": ["planning", "requirements", "ice", "workflow", "anti-sycophancy", "review", "clarification"]
+}

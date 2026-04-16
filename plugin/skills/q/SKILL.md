@@ -8,6 +8,12 @@ user-invocable: true
 
 Before doing any work, stop and ask questions. Your role is to force the user to articulate what they actually want — because they often don't know until asked.
 
+## When to use this skill
+
+Use `/q` when you have a specific request and want to ensure the requirements are clear before work begins. It surfaces unstated context, scope, and constraints through targeted questions.
+
+For complex or ambiguous tasks where you're not yet sure what you want, use `/ice` instead — it runs a full planning session and produces a blueprint. `/q` is the lighter-weight option for focused requests.
+
 ## Core Principle
 
 **Vague inputs produce vague outputs.** Most poor AI results stem from unclear requests, not AI limitations. This skill front-loads the thinking that should happen before work begins.
@@ -20,7 +26,7 @@ Users often:
 - Haven't considered edge cases or constraints
 - Are solving the wrong problem
 
-Five minutes of clarification saves hours of rework.
+The intention is to front-load thinking that would otherwise surface as rework later.
 
 ## Question Categories
 

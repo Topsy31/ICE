@@ -6,7 +6,7 @@ Inherits from root `CLAUDE.md`.
 
 The ICE Plugin — an open-source Claude Code plugin packaging the ICE planning framework (Intent, Constraints, Expectations) as a distributable skill for the Claude Code marketplace.
 
-ICE structures planning conversations between human and AI before implementation begins, surfacing requirements through structured dialogue, enforcing critical review, and producing a documented blueprint. It is a direct counter to sycophancy and vague-input failures.
+ICE structures planning conversations between human and AI before implementation begins, surfacing requirements through structured dialogue, enforcing critical review, and producing a documented blueprint. It reduces agreement bias and vague-input failures.
 
 The plugin packages the following skills:
 - `/ice` — Full ICE planning session with blueprint output
@@ -25,16 +25,19 @@ The plugin packages the following skills:
 ```
 ICE/
 ├── .claude-plugin/
-│   └── plugin.json          ← Plugin manifest
-├── skills/
-│   ├── ice/
-│   │   └── SKILL.md
-│   ├── q/
-│   │   └── SKILL.md
-│   ├── challenge/
-│   │   └── SKILL.md
-│   └── verify/
-│       └── SKILL.md
+│   └── marketplace.json     ← Marketplace catalog (repo root)
+├── plugin/
+│   ├── .claude-plugin/
+│   │   └── plugin.json      ← Plugin manifest
+│   └── skills/
+│       ├── ice/
+│       │   └── SKILL.md
+│       ├── q/
+│       │   └── SKILL.md
+│       ├── challenge/
+│       │   └── SKILL.md
+│       └── verify/
+│           └── SKILL.md
 ├── .claude/
 │   └── settings.local.json
 ├── .gitignore
@@ -45,11 +48,12 @@ ICE/
 
 ## Key Files
 
-- `skills/ice/SKILL.md` — Core ICE planning skill
-- `skills/q/SKILL.md` — Clarifying questions skill
-- `skills/challenge/SKILL.md` — Assumption challenge skill
-- `skills/verify/SKILL.md` — Output verification skill
-- `.claude-plugin/plugin.json` — Plugin manifest for marketplace distribution
+- `plugin/skills/ice/SKILL.md` — Core ICE planning skill
+- `plugin/skills/q/SKILL.md` — Clarifying questions skill
+- `plugin/skills/challenge/SKILL.md` — Assumption challenge skill
+- `plugin/skills/verify/SKILL.md` — Output verification skill
+- `plugin/.claude-plugin/plugin.json` — Plugin manifest
+- `.claude-plugin/marketplace.json` — Marketplace catalog for distribution
 
 ## Development Guidelines
 

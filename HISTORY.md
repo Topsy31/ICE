@@ -4,6 +4,21 @@ Development log for the ICE Claude Code plugin.
 
 ---
 
+## 2026-04-16 — ICE Skill Improvements
+
+Validated the `/ice` skill using `/verify` and applied five recommendations:
+
+- **Begin section** — conditional start: if a task is already stated, go directly to Phase 1 Intent rather than asking the user to restate it
+- **Blueprint template** — added `Date: [YYYY-MM-DD]` field to the header
+- **Phase 4 Critical Review** — now requires a numbered list of at least three findings before proceeding to Phase 5; prevents open-ended dialogue with no recorded output
+- **Phase 5 Second Pass** — after blueprint is presented, user is invited to run ICE again by default; re-entry targets Intent with an explicit challenge to the blueprint rather than a full restart, to surface deeper intent
+
+Recommendations not acted on:
+- "Dual nature" constraints claim — kept as-is (intentional design philosophy)
+- Blueprint save path — kept as open offer with no prescribed convention
+
+---
+
 ## 2026-04-16 — Project Initialised
 
 - Created project structure under `e:\Vibe Coding\ICE\`
